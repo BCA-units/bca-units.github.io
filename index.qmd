@@ -1,0 +1,26 @@
+---
+pagetitle: "BCA units: Master of Biostatistics"
+listing:
+  id: units
+  contents: units.yml
+  template: units.ejs
+---
+
+```{=html}
+<header class="top">
+  <img src="images/bca-logo.png" width="440" height="435" alt="Biostatistics Collaboration of Australia">
+  <div>
+    <h1>Find your unit site</h1>
+    <p>Notes and materials for the BCA Master of Biostatistics. Choose your unit, then the semester you are enrolled in. Units without a link don’t have a site here yet.</p>
+  </div>
+</header>
+```
+
+::: {#units}
+:::
+
+```{=html}
+<footer class="end">
+  <p>Semesters, coordinators and prerequisites are from the BCA Program Outline 2027. For enrolment and course rules, go to <a href="https://www.bca.edu.au/">bca.edu.au</a>.</p>
+</footer>
+```

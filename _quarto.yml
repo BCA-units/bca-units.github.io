@@ -1,0 +1,15 @@
+# Landing page served at https://bca-units.github.io/
+project:
+  type: website
+  output-dir: _site
+  render: [index.qmd]
+website:
+  title: "BCA units"
+  description: "Unit sites for the BCA Master of Biostatistics, by semester"
+  favicon: images/favicon.png
+format:
+  html:
+    theme: [brand, styles.scss]
+    page-layout: custom
+    toc: false
+    anchor-sections: false

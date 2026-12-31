@@ -1,0 +1,27 @@
+```{=html}
+<%
+const groups = [["compulsory", "Compulsory units"], ["elective", "Electives"]];
+const refs = (codes) => codes.map(c => `<a href="#${c}">${c}</a>`).join(", ");
+const cell = (unit, s, name) => {
+  if (!s) return `<td class="sem none" data-sem="${name}">Not offered</td>`;
+  const who = `<span class="who">${s.coordinator}</span><span class="uni">${s.university || ""}</span>`;
+  return s.site
+    ? `<td class="sem has-site" data-sem="${name}"><a class="site" href="${s.site}"><span class="open">Open ${unit} site</span>${who}</a></td>`
+    : `<td class="sem" data-sem="${name}">${who}</td>`;
+};
+for (const [key, label] of groups) { %>
+<section class="units" aria-labelledby="<%= key %>">
+<table data-quarto-disable-processing="true">
+<thead><tr><th scope="col"><h2 id="<%= key %>"><%= label %></h2></th><th scope="col">Semester 1</th><th scope="col">Semester 2</th></tr></thead>
+<tbody>
+<% for (const u of items.filter(i => i.group === key)) { %>
+<tr id="<%= u.code %>">
+<th scope="row"><div class="unit"><span class="code"><%= u.code %></span><span class="name"><%= u.title %></span>
+<% if (u.before || u.alongside || u.note) { %><span class="pre"><% if (u.before) { %>Before: <%= refs(u.before) %>. <% } %><% if (u.alongside) { %>Before or alongside: <%= refs(u.alongside) %>. <% } %><%= u.note || "" %></span><% } %></div></th>
+<%= cell(u.code, u.s1, "Semester 1") %>
+<%= cell(u.code, u.s2, "Semester 2") %>
+</tr>
+<% } %>
+</tbody></table></section>
+<% } %>
+```

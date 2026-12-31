@@ -1,0 +1,113 @@
+# ONE ENTRY PER UNIT. This is the only file to edit when a unit changes hands
+# or gets a site. Saving it on github.com rebuilds the page.
+#
+# To link a site, add a `site:` line under the semester:
+#   s2:
+#     coordinator: Dr Name
+#     university: University
+#     site: https://bca-units.github.io/RM1-S2/
+# The address can also be on an academic's own GitHub or website.
+# Leave out s1 or s2 when the unit is not offered that semester.
+#
+# before    = units to complete first
+# alongside = units to complete first or take at the same time
+#
+# Source: BCA Program Outline 2027 (19 November 2026)
+
+- code: EPI
+  title: Epidemiology
+  group: compulsory
+  s1: {coordinator: "Your home university"}
+  s2: {coordinator: "Monash University students", university: "Other students: ask your program coordinator"}
+
+- code: MFB
+  title: Mathematical Foundations for Biostatistics
+  group: compulsory
+  s1: {coordinator: "Dr Rhys Bowden, Dr Shenal Dedduwakumara", university: "Monash University, Adelaide University"}
+  s2: {coordinator: "Dr Shenal Dedduwakumara, Dr Rhys Bowden", university: "Adelaide University, Monash University"}
+
+- code: DMC
+  title: Data Management and Statistical Computing
+  group: compulsory
+  s1: {coordinator: "Dr Shenal Dedduwakumara", university: "Adelaide University"}
+  s2: {coordinator: "Dr Sam Clifford", university: "University of Queensland"}
+
+- code: PSI
+  title: Principles of Statistical Inference
+  group: compulsory
+  before: [MFB]
+  s1: {coordinator: "A/Prof Erin Cvejic", university: "University of Sydney"}
+  s2: {coordinator: "Dr Farzaneh Boroumand", university: "University of Sydney"}
+
+- code: RM1
+  title: Regression Modelling for Biostatistics 1
+  group: compulsory
+  before: [EPI, MFB]
+  alongside: [PSI]
+  s1:
+    coordinator: "Prof Armando Teixeira-Pinto"
+    university: "University of Sydney"
+    site: https://atpinto.github.io/RM1/
+  s2: {coordinator: "Dr Liz Ryan, Prof Rory Wolfe", university: "Monash University"}
+
+- code: RM2
+  title: Regression Modelling for Biostatistics 2
+  group: compulsory
+  before: [EPI, MFB, PSI, RM1]
+  s1: {coordinator: "Dr Michael Waller", university: "University of Queensland"}
+  s2: {coordinator: "A/Prof Tim Schlub", university: "University of Sydney"}
+
+- code: WPP
+  title: Biostatistics Research/Practical Project
+  group: compulsory
+  before: [RM1, DMC]
+  alongside: [RM2]
+  note: "At least four units completed first."
+  s1: {coordinator: "Your home university", university: "By arrangement with your program coordinator"}
+  s2: {coordinator: "Your home university", university: "By arrangement with your program coordinator"}
+
+- code: BAY
+  title: Bayesian Statistical Methods
+  group: elective
+  before: [EPI, MFB, PSI, RM1]
+  s2: {coordinator: "Dr Shuvo Bakar", university: "University of Sydney"}
+
+- code: CSI
+  title: Causal Inference
+  group: elective
+  before: [EPI, MFB, RM1]
+  note: "An equivalent multivariable regression unit can replace RM1."
+  s1: {coordinator: "Dr Daisy Shepherd", university: "Murdoch Children’s Research Institute"}
+
+- code: CLB
+  title: Clinical Biostatistics
+  group: elective
+  before: [EPI, MFB, PSI]
+  alongside: [RM1]
+  s1: {coordinator: "Dr Sam Clifford", university: "University of Queensland"}
+
+- code: DES
+  title: Design of Randomised Controlled Trials
+  group: elective
+  before: [EPI, MFB]
+  alongside: [PSI]
+  s2: {coordinator: "A/Prof Lynne Giles", university: "Adelaide University"}
+
+- code: HIS
+  title: Health Indicators and Health Surveys
+  group: elective
+  alongside: [MFB]
+  s1: {coordinator: "A/Prof Kylie-Ann Mallitt", university: "University of Sydney"}
+
+- code: LCD
+  title: Longitudinal and Correlated Data
+  group: elective
+  before: [EPI, MFB, PSI, RM1]
+  s1: {coordinator: "Dr Sophie Zaloumis, Dr Megha Rajasekhar", university: "University of Melbourne"}
+  s2: {coordinator: "Prof Andrew Forbes, Prof Jessica Kasza", university: "Monash University"}
+
+- code: MLB
+  title: Machine Learning for Biostatistics
+  group: elective
+  before: [EPI, MFB, PSI, RM1]
+  s2: {coordinator: "Dr Andrew Grant", university: "University of Sydney"}

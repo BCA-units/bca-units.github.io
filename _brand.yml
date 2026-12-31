@@ -1,0 +1,23 @@
+# BCA colours and type, taken from the BCA logo. The unit template uses the same file.
+meta:
+  name: BCA units
+logo:
+  medium: images/bca-logo.png
+color:
+  palette:
+    orange: "#ff6a00"
+    navy: "#0f2a4a"
+    teal: "#0b7480"
+    mist: "#eaf3f4"
+  foreground: navy
+  background: "#ffffff"
+  primary: teal
+typography:
+  fonts:
+    - family: Figtree
+      source: google
+      weight: [400, 600, 800]
+  base: Figtree
+  headings:
+    family: Figtree
+    weight: 800

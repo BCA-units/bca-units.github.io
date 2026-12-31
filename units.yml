@@ -48,7 +48,10 @@
     coordinator: "Prof Armando Teixeira-Pinto"
     university: "University of Sydney"
     site: https://bca-units.github.io/RM1/
-  s2: {coordinator: "Dr Liz Ryan, Prof Rory Wolfe", university: "Monash University"}
+  s2:
+    coordinator: "Dr Liz Ryan, Prof Rory Wolfe"
+    university: "Monash University"
+    site: https://bca-units.github.io/RM1/
 
 - code: RM2
   title: Regression Modelling for Biostatistics 2
